@@ -1,0 +1,17 @@
+{
+  "description": "Confusion matrix of the frozen tuned model on the held-out test set (reproduction of notebook Figure 4; test set used for reproduction only).",
+  "model_sha256": "0c8dffb67362ea2be786302d64f49887e190edadde6015a154014cd515afafc9",
+  "source_csv_sha256": "d55e294ab565e75b8a10c7083882a54d1f63c165ad5fff99a44f6f424c295ba9",
+  "model_key": "Random Forest (tuned)",
+  "class_labels": {
+    "0": "Not popular",
+    "1": "Popular"
+  },
+  "confusion_matrix": {
+    "true_negative": 2131,
+    "false_positive": 1350,
+    "false_negative": 971,
+    "true_positive": 3114
+  },
+  "n_test": 7566
+}

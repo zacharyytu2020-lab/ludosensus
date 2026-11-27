@@ -1,0 +1,142 @@
+/* 01 Overview: cinematic entrance (design reference 06, top-left).
+   Deliberately different from the analytical pages: full-bleed, large type, generous space. */
+
+.view--overview { max-width: none; padding: 0 0 var(--s-8); }
+
+/* ---------- hero ---------- */
+.ov-hero {
+  position: relative; isolation: isolate; overflow: hidden;
+  /* Shorter than the viewport so the metrics strip is partly visible on first load (desktop). */
+  min-height: clamp(560px, calc(86vh - var(--topbar-h)), 820px);
+  display: grid; align-items: center;
+  padding: var(--s-6) clamp(var(--s-4), 5vw, 96px) var(--s-7);
+  background:
+    radial-gradient(70% 70% at 68% 42%, rgba(255, 120, 53, 0.10), transparent 60%),
+    radial-gradient(50% 60% at 10% 100%, rgba(215, 38, 61, 0.06), transparent 70%),
+    #06070A;
+  border-bottom: 1px solid var(--hairline);
+}
+/* fine cinematic grain lines (decorative) */
+.ov-hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.012) 0 1px, transparent 1px 4px);
+}
+.ov-hero__stage {
+  position: absolute; z-index: -1;
+  top: 0; bottom: 0; right: -4vw; width: min(70vw, 1080px);
+}
+.ov-sphere { width: 100%; height: 100%; display: block; }
+.ov-deco {
+  position: absolute; right: clamp(var(--s-4), 6vw, 120px); bottom: var(--s-5);
+  color: var(--text-faint); font-size: 10.5px; opacity: 0.8;
+}
+
+.ov-hero__copy { max-width: 900px; display: grid; gap: var(--s-5); }
+.ov-kicker { display: flex; gap: var(--s-5); color: var(--accent-2); }
+.ov-kicker__idx { color: var(--text-faint); }
+.ov-title {
+  font-family: var(--font-display); font-weight: 500; text-transform: uppercase;
+  font-size: clamp(2.2rem, 0.9rem + 3.9vw, 4.6rem); line-height: 1; letter-spacing: -0.015em;
+  display: grid; text-shadow: 0 2px 30px rgba(6, 7, 10, 0.8);
+}
+.ov-title__line { white-space: nowrap; }
+.ov-title__line--hot {
+  background: linear-gradient(90deg, #FF7835 0%, #FFB547 55%, #EAC18A 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  text-shadow: none;
+}
+.ov-lede { max-width: 58ch; font-size: clamp(1rem, 0.9rem + 0.35vw, 1.2rem); color: var(--text-muted); line-height: 1.6; }
+.ov-ctas { display: flex; flex-wrap: wrap; gap: var(--s-3); }
+.ov-cta { min-height: 52px; padding: 0 var(--s-5); font-size: var(--fs-base); gap: var(--s-4); }
+.ov-cta--ghost { background: rgba(9, 11, 16, 0.55); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.ov-scope { font-size: var(--fs-sm); color: var(--text-faint); max-width: 60ch; padding-left: var(--s-3); border-left: 1px solid var(--accent); }
+
+/* entrance motion (none under reduced motion: tokens set durations to 0) */
+.ov-hero__copy > * { animation: ov-rise 900ms var(--ease) both; }
+.ov-hero__copy > *:nth-child(2) { animation-delay: 80ms; }
+.ov-hero__copy > *:nth-child(3) { animation-delay: 160ms; }
+.ov-hero__copy > *:nth-child(4) { animation-delay: 240ms; }
+.ov-hero__copy > *:nth-child(5) { animation-delay: 320ms; }
+@keyframes ov-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .ov-hero__copy > * { animation: none; } }
+
+/* ---------- metrics strip ---------- */
+.ov-kpis {
+  max-width: var(--maxw); margin: 0 auto; padding: 0 clamp(var(--s-4), 3vw, var(--s-7));
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-bottom: 1px solid var(--hairline);
+}
+.ov-kpi { display: grid; gap: 4px; align-content: start; padding: var(--s-5) var(--s-5) var(--s-5) 0; }
+.ov-kpi + .ov-kpi { padding-left: var(--s-5); border-left: 1px solid var(--hairline); }
+.ov-kpi__value { font-weight: 250; font-size: clamp(2rem, 1.4rem + 1.6vw, 2.9rem); letter-spacing: -0.03em; line-height: 1.05; font-variant-numeric: tabular-nums; }
+.ov-kpi:first-child .ov-kpi__value, .ov-kpi[data-kpi="test_f1"] .ov-kpi__value { color: var(--accent); }
+.ov-kpi__label { color: var(--text); }
+.ov-kpi__sub { font-size: 13px; color: var(--text-muted); }
+
+/* ---------- section entrances ---------- */
+.ov-trio {
+  max-width: var(--maxw); margin: var(--s-7) auto 0; padding: 0 clamp(var(--s-4), 3vw, var(--s-7));
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-4);
+}
+.ov-card {
+  position: relative; display: grid; gap: var(--s-3); align-content: start; padding: var(--s-5);
+  border: 1px solid var(--hairline); border-radius: var(--radius); text-decoration: none; color: var(--text);
+  background: linear-gradient(180deg, rgba(28, 33, 44, 0.45), rgba(13, 15, 21, 0.6));
+  transition: border-color var(--t-med) var(--ease), transform var(--t-med) var(--ease), background var(--t-med);
+}
+.ov-card:hover { border-color: rgba(255, 120, 53, 0.45); transform: translateY(-2px); background: linear-gradient(180deg, rgba(255, 120, 53, 0.07), rgba(13, 15, 21, 0.6)); }
+.ov-card:hover .ov-card__go { color: var(--accent); }
+.ov-card__top { display: flex; justify-content: space-between; align-items: flex-start; }
+.ov-card__num { color: var(--accent-2); }
+.ov-card__title { font-family: var(--font-display); font-weight: 500; font-size: 1.45rem; letter-spacing: -0.01em; }
+.ov-card__text { font-size: var(--fs-sm); color: var(--text-muted); line-height: 1.55; }
+.ov-card__go { color: var(--text-faint); margin-top: var(--s-2); transition: color var(--t-fast); }
+.ov-glyph { width: 84px; height: 84px; flex: none; margin: -8px -8px 0 0; }
+.ov-glyph .g-on { stroke: var(--accent); stroke-width: 1.2; stroke-linecap: round; }
+.ov-glyph .g-off { stroke: var(--surface-3); stroke-width: 1.2; stroke-linecap: round; }
+.ov-glyph .g-ring { fill: none; stroke: var(--hairline-strong); }
+.ov-glyph .g-ray { stroke: var(--accent-2); stroke-width: 0.6; stroke-opacity: 0.7; }
+.ov-glyph .g-ray--hot { stroke: var(--pink); }
+.ov-glyph .g-bar { fill: var(--surface-3); }
+.ov-glyph .g-bar--hot { fill: var(--accent); }
+.ov-glyph .g-axis { stroke: var(--hairline-strong); }
+.ov-glyph .g-target { stroke: var(--accent-2); stroke-dasharray: 3 3; }
+
+/* ---------- purpose, limits, credit ---------- */
+.ov-about {
+  max-width: var(--maxw); margin: var(--s-7) auto 0; padding: var(--s-6) clamp(var(--s-4), 3vw, var(--s-7)) 0;
+  display: grid; grid-template-columns: 1fr 1fr 1.2fr; gap: var(--s-6);
+  border-top: 1px solid var(--hairline);
+}
+.ov-about__h { color: var(--text-faint); margin-bottom: var(--s-3); font-weight: 500; }
+.ov-list { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--s-2); font-size: var(--fs-sm); color: var(--text-muted); }
+.ov-list li { padding-left: 18px; position: relative; }
+.ov-list li::before { content: "+"; position: absolute; left: 0; color: var(--accent); font-family: var(--font-mono); }
+.ov-list--not li::before { content: "–"; color: var(--pink); }
+.ov-credit { display: grid; gap: 6px; padding-left: var(--s-5); border-left: 1px solid var(--hairline); }
+.ov-credit__label { color: var(--accent-2); }
+.ov-credit__title { font-size: var(--fs-md); color: var(--text); font-weight: 500; }
+.ov-credit__by { font-size: var(--fs-sm); color: var(--text-muted); }
+.ov-credit__note { font-size: 13px; color: var(--text-faint); }
+
+/* ---------- responsive ---------- */
+@media (max-width: 1100px) {
+  .ov-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ov-kpi:nth-child(3) { padding-left: 0; border-left: 0; }
+  .ov-kpi:nth-child(n + 3) { border-top: 1px solid var(--hairline); }
+  .ov-trio { grid-template-columns: minmax(0, 1fr); }
+  .ov-about { grid-template-columns: 1fr 1fr; }
+  .ov-credit { grid-column: 1 / -1; padding-left: 0; border-left: 0; padding-top: var(--s-4); border-top: 1px solid var(--hairline); }
+}
+@media (max-width: 760px) {
+  .ov-hero { align-items: start; padding-top: min(78vw, 400px); min-height: 0; padding-bottom: var(--s-7); }
+  .ov-hero__stage { left: 0; right: 0; width: auto; top: 0; bottom: auto; height: min(90vw, 440px); }
+  .ov-deco { right: var(--s-4); bottom: var(--s-2); }
+  .ov-kpis { grid-template-columns: minmax(0, 1fr); }
+  .ov-kpi, .ov-kpi + .ov-kpi { padding: var(--s-4) 0; border-left: 0; }
+  .ov-kpi + .ov-kpi { border-top: 1px solid var(--hairline); }
+  .ov-about { grid-template-columns: minmax(0, 1fr); }
+  .ov-cta { width: 100%; justify-content: space-between; }
+}
+
+@media (max-width: 520px) { .ov-title__line { white-space: normal; } }

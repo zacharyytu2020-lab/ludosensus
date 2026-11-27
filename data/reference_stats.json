@@ -1,0 +1,535 @@
+{
+  "source_csv_sha256": "d55e294ab565e75b8a10c7083882a54d1f63c165ad5fff99a44f6f424c295ba9",
+  "n_games": 37826,
+  "popular_share": 0.5399460688415376,
+  "price_buckets": {
+    "bins": [
+      -0.01,
+      0,
+      5,
+      10,
+      20,
+      40,
+      1000000.0
+    ],
+    "labels": [
+      "Free",
+      "$0-5",
+      "$5-10",
+      "$10-20",
+      "$20-40",
+      "$40+"
+    ]
+  },
+  "by_price_bucket": [
+    {
+      "bucket": "Free",
+      "popular_share": 0.46682417798779285,
+      "n_games": 5079
+    },
+    {
+      "bucket": "$0-5",
+      "popular_share": 0.5216099010865858,
+      "n_games": 20523
+    },
+    {
+      "bucket": "$5-10",
+      "popular_share": 0.6164635874185321,
+      "n_games": 7058
+    },
+    {
+      "bucket": "$10-20",
+      "popular_share": 0.5944853815070121,
+      "n_games": 4207
+    },
+    {
+      "bucket": "$20-40",
+      "popular_share": 0.5505050505050505,
+      "n_games": 792
+    },
+    {
+      "bucket": "$40+",
+      "popular_share": 0.3592814371257485,
+      "n_games": 167
+    }
+  ],
+  "by_release_year": [
+    {
+      "year": 2006,
+      "popular_share": 0.7076923076923077,
+      "n_games": 65
+    },
+    {
+      "year": 2007,
+      "popular_share": 0.625,
+      "n_games": 88
+    },
+    {
+      "year": 2008,
+      "popular_share": 0.6068965517241379,
+      "n_games": 145
+    },
+    {
+      "year": 2009,
+      "popular_share": 0.5579710144927537,
+      "n_games": 276
+    },
+    {
+      "year": 2010,
+      "popular_share": 0.5225225225225225,
+      "n_games": 222
+    },
+    {
+      "year": 2011,
+      "popular_share": 0.45454545454545453,
+      "n_games": 253
+    },
+    {
+      "year": 2012,
+      "popular_share": 0.5189873417721519,
+      "n_games": 316
+    },
+    {
+      "year": 2013,
+      "popular_share": 0.47954545454545455,
+      "n_games": 440
+    },
+    {
+      "year": 2014,
+      "popular_share": 0.3760387811634349,
+      "n_games": 1444
+    },
+    {
+      "year": 2015,
+      "popular_share": 0.3729050279329609,
+      "n_games": 2148
+    },
+    {
+      "year": 2016,
+      "popular_share": 0.41137346192218155,
+      "n_games": 3007
+    },
+    {
+      "year": 2017,
+      "popular_share": 0.42343422235540906,
+      "n_games": 3337
+    },
+    {
+      "year": 2018,
+      "popular_share": 0.4469289555618455,
+      "n_games": 3533
+    },
+    {
+      "year": 2019,
+      "popular_share": 0.5431976166832175,
+      "n_games": 3021
+    },
+    {
+      "year": 2020,
+      "popular_share": 0.5692263773908078,
+      "n_games": 3503
+    },
+    {
+      "year": 2021,
+      "popular_share": 0.6000602772754672,
+      "n_games": 3318
+    },
+    {
+      "year": 2022,
+      "popular_share": 0.6020793950850661,
+      "n_games": 3174
+    },
+    {
+      "year": 2023,
+      "popular_share": 0.6341040462427746,
+      "n_games": 3460
+    },
+    {
+      "year": 2024,
+      "popular_share": 0.6730675741370928,
+      "n_games": 4114
+    },
+    {
+      "year": 2025,
+      "popular_share": 0.7125129265770423,
+      "n_games": 1934
+    }
+  ],
+  "numeric_ranges": {
+    "price": {
+      "min": 0.0,
+      "p01": 0.0,
+      "p05": 0.0,
+      "median": 2.99,
+      "p95": 17.49,
+      "p99": 29.99,
+      "max": 299.9
+    },
+    "release_year": {
+      "min": 1997.0,
+      "p01": 2009.0,
+      "p05": 2014.0,
+      "median": 2020.0,
+      "p95": 2025.0,
+      "p99": 2025.0,
+      "max": 2025.0
+    },
+    "required_age": {
+      "min": 0.0,
+      "p01": 0.0,
+      "p05": 0.0,
+      "median": 0.0,
+      "p95": 0.0,
+      "p99": 17.0,
+      "max": 18.0
+    },
+    "dlc_count": {
+      "min": 0.0,
+      "p01": 0.0,
+      "p05": 0.0,
+      "median": 0.0,
+      "p95": 3.0,
+      "p99": 15.0,
+      "max": 3703.0
+    },
+    "achievements": {
+      "min": 0.0,
+      "p01": 0.0,
+      "p05": 0.0,
+      "median": 14.0,
+      "p95": 78.0,
+      "p99": 186.0,
+      "max": 9821.0
+    },
+    "n_languages": {
+      "min": 0.0,
+      "p01": 1.0,
+      "p05": 1.0,
+      "median": 2.0,
+      "p95": 15.0,
+      "p99": 29.0,
+      "max": 103.0
+    }
+  },
+  "required_age_values": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    10,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18
+  ],
+  "platform_share": {
+    "windows": 0.9998942526304658,
+    "mac": 0.2647385396288267,
+    "linux": 0.17799925976841327
+  },
+  "labels": {
+    "Action": {
+      "share_of_games": 0.46238037328821446,
+      "popular_share_with_label": 0.5071469411092052,
+      "n_games": 17490
+    },
+    "Adventure": {
+      "share_of_games": 0.492491936763073,
+      "popular_share_with_label": 0.5526329915722797,
+      "n_games": 18629
+    },
+    "Casual": {
+      "share_of_games": 0.4136572727753397,
+      "popular_share_with_label": 0.5745510321467374,
+      "n_games": 15647
+    },
+    "Indie": {
+      "share_of_games": 0.7381695130333633,
+      "popular_share_with_label": 0.5506768856099133,
+      "n_games": 27922
+    },
+    "RPG": {
+      "share_of_games": 0.24102469201078622,
+      "popular_share_with_label": 0.518920697597894,
+      "n_games": 9117
+    },
+    "Single-player": {
+      "share_of_games": 0.9463332099614022,
+      "popular_share_with_label": 0.5507877975192759,
+      "n_games": 35796
+    },
+    "Steam Achievements": {
+      "share_of_games": 0.6401945751599429,
+      "popular_share_with_label": 0.5827139081598943,
+      "n_games": 24216
+    },
+    "Full controller support": {
+      "share_of_games": 0.3015121873843388,
+      "popular_share_with_label": 0.6313020604997808,
+      "n_games": 11405
+    },
+    "Steam Cloud": {
+      "share_of_games": 0.40794691482049383,
+      "popular_share_with_label": 0.6379366210874214,
+      "n_games": 15431
+    },
+    "Family Sharing": {
+      "share_of_games": 0.8640088827790409,
+      "popular_share_with_label": 0.5495379719723396,
+      "n_games": 32682
+    },
+    "Fantasy": {
+      "share_of_games": 0.13969227515465552,
+      "popular_share_with_label": 0.5984102952308857,
+      "n_games": 5284
+    },
+    "Pixel Graphics": {
+      "share_of_games": 0.1580658806112198,
+      "popular_share_with_label": 0.7046328817528015,
+      "n_games": 5979
+    },
+    "Singleplayer": {
+      "share_of_games": 0.6036059853011156,
+      "popular_share_with_label": 0.6012175893482831,
+      "n_games": 22832
+    },
+    "2D": {
+      "share_of_games": 0.29582826627187647,
+      "popular_share_with_label": 0.6849865951742627,
+      "n_games": 11190
+    },
+    "Retro": {
+      "share_of_games": 0.1077565695553323,
+      "popular_share_with_label": 0.6879293424926398,
+      "n_games": 4076
+    },
+    "Arcade": {
+      "share_of_games": 0.10720139586527785,
+      "popular_share_with_label": 0.6236744759556103,
+      "n_games": 4055
+    },
+    "Shooter": {
+      "share_of_games": 0.10767725902818168,
+      "popular_share_with_label": 0.5219739749570341,
+      "n_games": 4073
+    },
+    "Action-Adventure": {
+      "share_of_games": 0.09728757997144821,
+      "popular_share_with_label": 0.5467391304347826,
+      "n_games": 3680
+    },
+    "Multi-player": {
+      "share_of_games": 0.23623962353936445,
+      "popular_share_with_label": 0.46542076991942705,
+      "n_games": 8936
+    },
+    "Co-op": {
+      "share_of_games": 0.15261989108020937,
+      "popular_share_with_label": 0.49021306080027716,
+      "n_games": 5773
+    },
+    "Online Co-op": {
+      "share_of_games": 0.0856553693226881,
+      "popular_share_with_label": 0.44351851851851853,
+      "n_games": 3240
+    },
+    "Multiplayer": {
+      "share_of_games": 0.17548775974197642,
+      "popular_share_with_label": 0.4802651401024405,
+      "n_games": 6638
+    },
+    "Platformer": {
+      "share_of_games": 0.09604504837942156,
+      "popular_share_with_label": 0.6352876410679879,
+      "n_games": 3633
+    },
+    "3D": {
+      "share_of_games": 0.17168085443874584,
+      "popular_share_with_label": 0.5411148752694795,
+      "n_games": 6494
+    },
+    "Funny": {
+      "share_of_games": 0.13760376460635543,
+      "popular_share_with_label": 0.6926032660902978,
+      "n_games": 5205
+    },
+    "Third Person": {
+      "share_of_games": 0.08494157457833236,
+      "popular_share_with_label": 0.5048241518829754,
+      "n_games": 3213
+    },
+    "Horror": {
+      "share_of_games": 0.1378152593454238,
+      "popular_share_with_label": 0.5461346633416458,
+      "n_games": 5213
+    },
+    "Psychological Horror": {
+      "share_of_games": 0.09408872204303918,
+      "popular_share_with_label": 0.6035403203146952,
+      "n_games": 3559
+    },
+    "Steam Trading Cards": {
+      "share_of_games": 0.26087876064082904,
+      "popular_share_with_label": 0.5167207134171058,
+      "n_games": 9868
+    },
+    "Story Rich": {
+      "share_of_games": 0.21249933907894042,
+      "popular_share_with_label": 0.6634735008708634,
+      "n_games": 8038
+    },
+    "Female Protagonist": {
+      "share_of_games": 0.12301062761063819,
+      "popular_share_with_label": 0.6309907586503332,
+      "n_games": 4653
+    },
+    "Sci-fi": {
+      "share_of_games": 0.1063025432242373,
+      "popular_share_with_label": 0.5655309624471524,
+      "n_games": 4021
+    },
+    "Exploration": {
+      "share_of_games": 0.16998889652619892,
+      "popular_share_with_label": 0.5769828926905132,
+      "n_games": 6430
+    },
+    "Atmospheric": {
+      "share_of_games": 0.23190398138846297,
+      "popular_share_with_label": 0.594391244870041,
+      "n_games": 8772
+    },
+    "First-Person": {
+      "share_of_games": 0.16168772801776557,
+      "popular_share_with_label": 0.5042511445389143,
+      "n_games": 6116
+    },
+    "Mystery": {
+      "share_of_games": 0.07989213768307514,
+      "popular_share_with_label": 0.6479152878888154,
+      "n_games": 3022
+    },
+    "Family Friendly": {
+      "share_of_games": 0.1008036800084598,
+      "popular_share_with_label": 0.6509310254392866,
+      "n_games": 3813
+    },
+    "Simulation": {
+      "share_of_games": 0.268968434410194,
+      "popular_share_with_label": 0.47326518576764304,
+      "n_games": 10174
+    },
+    "Strategy": {
+      "share_of_games": 0.2441178025696611,
+      "popular_share_with_label": 0.4891704570067143,
+      "n_games": 9234
+    },
+    "Early Access": {
+      "share_of_games": 0.11595199069423148,
+      "popular_share_with_label": 0.4370725034199726,
+      "n_games": 4386
+    },
+    "Steam Leaderboards": {
+      "share_of_games": 0.1086818590387564,
+      "popular_share_with_label": 0.6000972999270251,
+      "n_games": 4111
+    },
+    "Comedy": {
+      "share_of_games": 0.08676571670279702,
+      "popular_share_with_label": 0.7126751980499695,
+      "n_games": 3282
+    },
+    "Difficult": {
+      "share_of_games": 0.09834505366679004,
+      "popular_share_with_label": 0.6217741935483871,
+      "n_games": 3720
+    },
+    "Controller": {
+      "share_of_games": 0.08324961666578544,
+      "popular_share_with_label": 0.6789456970466815,
+      "n_games": 3149
+    },
+    "Free To Play": {
+      "share_of_games": 0.08396341141014117,
+      "popular_share_with_label": 0.45780856423173805,
+      "n_games": 3176
+    },
+    "Free to Play": {
+      "share_of_games": 0.09580711679796965,
+      "popular_share_with_label": 0.46799116997792495,
+      "n_games": 3624
+    },
+    "Puzzle": {
+      "share_of_games": 0.19325331782371913,
+      "popular_share_with_label": 0.6545827633378933,
+      "n_games": 7310
+    },
+    "Partial Controller Support": {
+      "share_of_games": 0.14838999629884206,
+      "popular_share_with_label": 0.5212898628184571,
+      "n_games": 5613
+    },
+    "Relaxing": {
+      "share_of_games": 0.10114735895944589,
+      "popular_share_with_label": 0.6685833768949294,
+      "n_games": 3826
+    },
+    "Colorful": {
+      "share_of_games": 0.14341986993073547,
+      "popular_share_with_label": 0.6927188940092166,
+      "n_games": 5425
+    },
+    "PvP": {
+      "share_of_games": 0.13665203828054778,
+      "popular_share_with_label": 0.4548268523892436,
+      "n_games": 5169
+    },
+    "Shared/Split Screen": {
+      "share_of_games": 0.07901972188441812,
+      "popular_share_with_label": 0.5881565741050518,
+      "n_games": 2989
+    },
+    "Remote Play Together": {
+      "share_of_games": 0.09038756410934277,
+      "popular_share_with_label": 0.5949107926294238,
+      "n_games": 3419
+    },
+    "Online PvP": {
+      "share_of_games": 0.10463702215407392,
+      "popular_share_with_label": 0.41561394643759475,
+      "n_games": 3958
+    },
+    "Survival": {
+      "share_of_games": 0.08758525881668694,
+      "popular_share_with_label": 0.4111077573196499,
+      "n_games": 3313
+    },
+    "Open World": {
+      "share_of_games": 0.09654734838470894,
+      "popular_share_with_label": 0.4482475355969332,
+      "n_games": 3652
+    },
+    "Cute": {
+      "share_of_games": 0.15766932797546662,
+      "popular_share_with_label": 0.738765928906774,
+      "n_games": 5964
+    },
+    "Great Soundtrack": {
+      "share_of_games": 0.09559562205890129,
+      "popular_share_with_label": 0.6717367256637168,
+      "n_games": 3616
+    },
+    "Anime": {
+      "share_of_games": 0.14064400148046316,
+      "popular_share_with_label": 0.6522556390977443,
+      "n_games": 5320
+    },
+    "Visual Novel": {
+      "share_of_games": 0.09078411674509597,
+      "popular_share_with_label": 0.7350029120559115,
+      "n_games": 3434
+    }
+  }
+}

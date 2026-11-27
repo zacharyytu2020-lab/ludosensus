@@ -1,0 +1,99 @@
+{
+    "model": "Random Forest",
+    "dataset_source": "FronkonGames Steam Games Dataset",
+    "dataset_url": "https://www.kaggle.com/datasets/fronkongames/steam-games-dataset",
+    "dataset_version": 61,
+    "raw_rows": 125855,
+    "cleaned_rows": 37826,
+    "training_rows": 30260,
+    "testing_rows": 7566,
+    "random_seed": 42,
+    "positive_review_threshold": 0.8,
+    "minimum_reviews": 30,
+    "features": [
+        "price",
+        "release_year",
+        "required_age",
+        "dlc_count",
+        "achievements",
+        "n_languages",
+        "windows",
+        "mac",
+        "linux",
+        "labels"
+    ],
+    "class_labels": {
+        "0": "Not popular",
+        "1": "Popular"
+    },
+    "best_parameters": {
+        "model__max_depth": 12,
+        "model__min_samples_leaf": 5
+    },
+    "best_cv_f1": 0.7209778244231113,
+    "cv_results": {
+        "Random Forest": {
+            "F1": 0.7198988061463785,
+            "F1 std": 0.00822421069648356,
+            "Precision": 0.6796999944668923,
+            "Recall": 0.7651851851851852,
+            "Accuracy": 0.6785
+        },
+        "Gradient Boosting": {
+            "F1": 0.7180552391709311,
+            "F1 std": 0.004805959070870293,
+            "Precision": 0.7009652182373621,
+            "Recall": 0.736111111111111,
+            "Accuracy": 0.6879
+        },
+        "Logistic Regression": {
+            "F1": 0.6908793811059577,
+            "F1 std": 0.005045729230640917,
+            "Precision": 0.6784327089132902,
+            "Recall": 0.703888888888889,
+            "Accuracy": 0.6599
+        },
+        "Dummy (baseline)": {
+            "F1": 0.5382394038192828,
+            "F1 std": 0.005183205493523421,
+            "Precision": 0.5415182755388941,
+            "Recall": 0.5349999999999999,
+            "Accuracy": 0.5043
+        }
+    },
+    "test_results": {
+        "Dummy (baseline)": {
+            "F1": 0.5504206804048287,
+            "Precision": 0.5483479105928085,
+            "Recall": 0.5525091799265606,
+            "Accuracy": 0.5126883425852498
+        },
+        "Random Forest (tuned)": {
+            "F1": 0.7285062580418763,
+            "Precision": 0.6975806451612904,
+            "Recall": 0.7623011015911872,
+            "Accuracy": 0.6932328839545334
+        }
+    },
+    "fairness_results": {
+        "Free": {
+            "n games": 1001.0,
+            "Popular share": 0.44455544455544455,
+            "F1": 0.6381909547738693
+        },
+        "Paid": {
+            "n games": 6565.0,
+            "Popular share": 0.5544554455445545,
+            "F1": 0.7377789242873727
+        }
+    },
+    "python_version": "3.13.18",
+    "library_versions": {
+        "scikit-learn": "1.6.1",
+        "pandas": "2.2.3",
+        "numpy": "2.4.6",
+        "scipy": "1.16.3",
+        "joblib": "1.6.0",
+        "threadpoolctl": "3.7.0"
+    }
+}

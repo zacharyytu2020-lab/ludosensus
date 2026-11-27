@@ -1,0 +1,17 @@
+# Render Blueprint for LudoSensus (temporary name). Free web service, native Python runtime (no Docker).
+# Field names checked against https://render.com/docs/blueprint-spec on 28 Nov 2026.
+# Python version comes from .python-version (3.13): our pinned packages are validated on 3.13,
+# while Render's current default is 3.14.
+services:
+  - type: web
+    name: ludosensus
+    runtime: python
+    plan: free                      # 0.1 CPU, 512 MB RAM; spins down after 15 min idle (~1 min to wake)
+    region: singapore               # closest Render region to Thailand
+    buildCommand: pip install -r requirements.txt
+    # Same command is verified locally before upload. --no-access-log: the app keeps no request logs.
+    startCommand: uvicorn server:app --host 0.0.0.0 --port $PORT --no-access-log
+    healthCheckPath: /healthz
+    envVars:
+      - key: GRADIO_ANALYTICS_ENABLED
+        value: "False"

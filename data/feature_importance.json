@@ -1,0 +1,417 @@
+{
+  "model_sha256": "0c8dffb67362ea2be786302d64f49887e190edadde6015a154014cd515afafc9",
+  "source_csv_sha256": "d55e294ab565e75b8a10c7083882a54d1f63c165ad5fff99a44f6f424c295ba9",
+  "mdi": {
+    "method": "Impurity-based (mean decrease in impurity) from the fitted RandomForest",
+    "data_used": "none (read from the fitted model)",
+    "features": [
+      {
+        "feature": "release_year",
+        "kind": "numeric",
+        "importance": 0.11700260135052547
+      },
+      {
+        "feature": "price",
+        "kind": "numeric",
+        "importance": 0.07031916318345816
+      },
+      {
+        "feature": "2D",
+        "kind": "label",
+        "importance": 0.05530922987278287
+      },
+      {
+        "feature": "achievements",
+        "kind": "numeric",
+        "importance": 0.05190717129282115
+      },
+      {
+        "feature": "Cute",
+        "kind": "label",
+        "importance": 0.04574867770527576
+      },
+      {
+        "feature": "Steam Cloud",
+        "kind": "label",
+        "importance": 0.0443039683684197
+      },
+      {
+        "feature": "Pixel Graphics",
+        "kind": "label",
+        "importance": 0.036270728041097836
+      },
+      {
+        "feature": "n_languages",
+        "kind": "numeric",
+        "importance": 0.03560586239104
+      },
+      {
+        "feature": "Singleplayer",
+        "kind": "label",
+        "importance": 0.028232889117000344
+      },
+      {
+        "feature": "Visual Novel",
+        "kind": "label",
+        "importance": 0.02428712235764795
+      },
+      {
+        "feature": "Puzzle",
+        "kind": "label",
+        "importance": 0.02228234634267825
+      },
+      {
+        "feature": "Story Rich",
+        "kind": "label",
+        "importance": 0.022093739710707164
+      },
+      {
+        "feature": "Funny",
+        "kind": "label",
+        "importance": 0.020258941837475456
+      },
+      {
+        "feature": "Colorful",
+        "kind": "label",
+        "importance": 0.01887061724252108
+      },
+      {
+        "feature": "Great Soundtrack",
+        "kind": "label",
+        "importance": 0.017776815814006447
+      },
+      {
+        "feature": "Simulation",
+        "kind": "label",
+        "importance": 0.016933647387535375
+      },
+      {
+        "feature": "Full controller support",
+        "kind": "label",
+        "importance": 0.01628054242277233
+      },
+      {
+        "feature": "mac",
+        "kind": "numeric",
+        "importance": 0.01627537070336278
+      },
+      {
+        "feature": "dlc_count",
+        "kind": "numeric",
+        "importance": 0.01617432934250556
+      },
+      {
+        "feature": "Retro",
+        "kind": "label",
+        "importance": 0.01443151448508759
+      },
+      {
+        "feature": "Survival",
+        "kind": "label",
+        "importance": 0.012483778216552778
+      },
+      {
+        "feature": "Comedy",
+        "kind": "label",
+        "importance": 0.011967150572159628
+      },
+      {
+        "feature": "Steam Trading Cards",
+        "kind": "label",
+        "importance": 0.011850185346594235
+      },
+      {
+        "feature": "Strategy",
+        "kind": "label",
+        "importance": 0.011654189504517907
+      },
+      {
+        "feature": "Action",
+        "kind": "label",
+        "importance": 0.011601293220985485
+      },
+      {
+        "feature": "RPG",
+        "kind": "label",
+        "importance": 0.01051006867452434
+      },
+      {
+        "feature": "Steam Achievements",
+        "kind": "label",
+        "importance": 0.009885801223372537
+      },
+      {
+        "feature": "Casual",
+        "kind": "label",
+        "importance": 0.00928493268189741
+      },
+      {
+        "feature": "Anime",
+        "kind": "label",
+        "importance": 0.009108115494167056
+      },
+      {
+        "feature": "linux",
+        "kind": "numeric",
+        "importance": 0.008949682069520128
+      },
+      {
+        "feature": "Adventure",
+        "kind": "label",
+        "importance": 0.008833345863068803
+      },
+      {
+        "feature": "Multi-player",
+        "kind": "label",
+        "importance": 0.008752540174253982
+      },
+      {
+        "feature": "Relaxing",
+        "kind": "label",
+        "importance": 0.008542805552201332
+      },
+      {
+        "feature": "Early Access",
+        "kind": "label",
+        "importance": 0.00823798014798695
+      },
+      {
+        "feature": "Indie",
+        "kind": "label",
+        "importance": 0.007812722226115388
+      },
+      {
+        "feature": "Atmospheric",
+        "kind": "label",
+        "importance": 0.007283013585563167
+      },
+      {
+        "feature": "Open World",
+        "kind": "label",
+        "importance": 0.007128826101179759
+      },
+      {
+        "feature": "Online PvP",
+        "kind": "label",
+        "importance": 0.007064414165890553
+      },
+      {
+        "feature": "Multiplayer",
+        "kind": "label",
+        "importance": 0.0067162571558492526
+      },
+      {
+        "feature": "Family Sharing",
+        "kind": "label",
+        "importance": 0.006536457417895284
+      },
+      {
+        "feature": "3D",
+        "kind": "label",
+        "importance": 0.0062237079682256535
+      },
+      {
+        "feature": "Steam Leaderboards",
+        "kind": "label",
+        "importance": 0.006112163104098014
+      },
+      {
+        "feature": "Arcade",
+        "kind": "label",
+        "importance": 0.00601328430297085
+      },
+      {
+        "feature": "Controller",
+        "kind": "label",
+        "importance": 0.005841733271373694
+      },
+      {
+        "feature": "Family Friendly",
+        "kind": "label",
+        "importance": 0.005604190309436798
+      },
+      {
+        "feature": "Exploration",
+        "kind": "label",
+        "importance": 0.005447237097428112
+      },
+      {
+        "feature": "Online Co-op",
+        "kind": "label",
+        "importance": 0.0051914136088644595
+      },
+      {
+        "feature": "First-Person",
+        "kind": "label",
+        "importance": 0.005044283042010872
+      },
+      {
+        "feature": "PvP",
+        "kind": "label",
+        "importance": 0.00501750047400304
+      },
+      {
+        "feature": "Platformer",
+        "kind": "label",
+        "importance": 0.004922297301292952
+      },
+      {
+        "feature": "Female Protagonist",
+        "kind": "label",
+        "importance": 0.004832219647266328
+      },
+      {
+        "feature": "Difficult",
+        "kind": "label",
+        "importance": 0.004806010247063519
+      },
+      {
+        "feature": "Partial Controller Support",
+        "kind": "label",
+        "importance": 0.0047903019915049114
+      },
+      {
+        "feature": "Co-op",
+        "kind": "label",
+        "importance": 0.004613746071029791
+      },
+      {
+        "feature": "Fantasy",
+        "kind": "label",
+        "importance": 0.004561191436828093
+      },
+      {
+        "feature": "Psychological Horror",
+        "kind": "label",
+        "importance": 0.004520452169108285
+      },
+      {
+        "feature": "Horror",
+        "kind": "label",
+        "importance": 0.004330439499181487
+      },
+      {
+        "feature": "Free to Play",
+        "kind": "label",
+        "importance": 0.004263628906208286
+      },
+      {
+        "feature": "Shooter",
+        "kind": "label",
+        "importance": 0.003980858913610778
+      },
+      {
+        "feature": "Single-player",
+        "kind": "label",
+        "importance": 0.0038807454938483876
+      },
+      {
+        "feature": "Action-Adventure",
+        "kind": "label",
+        "importance": 0.0038618189710730305
+      },
+      {
+        "feature": "Remote Play Together",
+        "kind": "label",
+        "importance": 0.0037702172021672285
+      },
+      {
+        "feature": "Sci-fi",
+        "kind": "label",
+        "importance": 0.0034452042396780624
+      },
+      {
+        "feature": "Mystery",
+        "kind": "label",
+        "importance": 0.003255146356926961
+      },
+      {
+        "feature": "Shared/Split Screen",
+        "kind": "label",
+        "importance": 0.0031762071544403957
+      },
+      {
+        "feature": "Third Person",
+        "kind": "label",
+        "importance": 0.003143365624713078
+      },
+      {
+        "feature": "Free To Play",
+        "kind": "label",
+        "importance": 0.0029514550623155177
+      },
+      {
+        "feature": "required_age",
+        "kind": "numeric",
+        "importance": 0.0018303421703140849
+      },
+      {
+        "feature": "windows",
+        "kind": "numeric",
+        "importance": 0.0
+      }
+    ],
+    "all_labels_combined": 0.6819354774964526
+  },
+  "permutation": {
+    "method": "Permutation importance (drop in F1 when one input column is shuffled)",
+    "data_used": "training split only",
+    "n_rows": 30260,
+    "n_repeats": 10,
+    "scoring": "f1",
+    "random_state": 42,
+    "training_f1_reference": 0.7762689753320683,
+    "features": [
+      {
+        "feature": "labels",
+        "mean_f1_drop": 0.1728214929282998,
+        "std": 0.002556384296104805
+      },
+      {
+        "feature": "release_year",
+        "mean_f1_drop": 0.041943420759223804,
+        "std": 0.0012833374889874283
+      },
+      {
+        "feature": "price",
+        "mean_f1_drop": 0.02138146892507329,
+        "std": 0.0008905230575018313
+      },
+      {
+        "feature": "achievements",
+        "mean_f1_drop": 0.012261429677548652,
+        "std": 0.0007165209347447784
+      },
+      {
+        "feature": "n_languages",
+        "mean_f1_drop": 0.009407796173640603,
+        "std": 0.0003470650913350269
+      },
+      {
+        "feature": "mac",
+        "mean_f1_drop": 0.0058524345018018285,
+        "std": 0.0005994752014388865
+      },
+      {
+        "feature": "dlc_count",
+        "mean_f1_drop": 0.0035764911157043057,
+        "std": 0.00029591298899742016
+      },
+      {
+        "feature": "linux",
+        "mean_f1_drop": 0.0027138328113965214,
+        "std": 0.00033155928506374983
+      },
+      {
+        "feature": "required_age",
+        "mean_f1_drop": 0.00023764203830544116,
+        "std": 7.981219802040066e-05
+      },
+      {
+        "feature": "windows",
+        "mean_f1_drop": 0.0,
+        "std": 0.0
+      }
+    ]
+  }
+}
